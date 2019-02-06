@@ -1,0 +1,26 @@
+Retour sur l'oral blanc 
+
+Prévoir d'ajouter et/ou de modifier :
+	- La démonstration de code
+	- Diagramme de classe
+	- Explication d'architecture(View , ModelView, Model ) à Présenter , et voir le code .
+	- Maquettes : Mettre en plus grand les écrans 
+	- Mettre les Nom des langages, environnement de développement etc…
+	- Les études de cas à déplacer après le contexte.
+
+Les oublis et les points à revoir :
+	- Les limites hypothétiques vont avec les améliorations .
+	- Défauts est-ce qu'on en trouve ? Si oui améliorations.
+	- Limites : 
+		○  Disponibilité des plats. 
+		○ Côté administrateur , ergonomique pour ajouter, supprimer, modifier.
+
+Les ajouts et suggestions :
+	- Proposition de cocher végan ou autre à la place d'enlever certains ingrédients
+	- Tests , scénarios.. (Penser à mettre dans le document à rendre)
+	- Gestion de projet à ne pas oublier.
+
+A voir en équipe :
+	- La cible marketting => Restauration classique.
+	- Tablette par table avec cordon.
+	- Question serveur ? 
